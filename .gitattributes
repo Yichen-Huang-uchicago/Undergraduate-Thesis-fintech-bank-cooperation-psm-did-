@@ -1,0 +1,2 @@
+# Exclude generated regression tables / rich text outputs from GitHub language stats
+*.rtf linguist-detectable=false
