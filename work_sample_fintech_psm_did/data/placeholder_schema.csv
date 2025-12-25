@@ -1,0 +1,16 @@
+variable,description
+CITY,Bank identifier
+Year,Calendar year
+TREAT,1 if bank ever cooperated with a tech firm in sample
+TREATYEAR,First cooperation year for treated banks
+AFTER,1 if Year >= TREATYEAR for treated banks, else 0
+TREAT_AFTER,TREAT*AFTER
+ROA,Profit/Assets
+NLP,Non-performing loans / total loans
+INC,Net operating income / assets
+FEEINCOME,Fee & commission income
+LOAN,Total loans
+lnASSET,log(total assets)
+LDR,Loans/Deposits
+EA,Equity/Assets
+CAR,Capital adequacy ratio
